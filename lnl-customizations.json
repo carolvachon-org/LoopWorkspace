@@ -1,17 +1,24 @@
 {
   "branch": "main",
   "selection": [
-    "future_carbs_4h",
+    "no_auth",
+    "2hlollipop",
     "profiles",
-    "basal_lock",
-    "negative_insulin"
+    "basal_lock"
   ],
   "installed": [
     {
-      "name": "future_carbs_4h",
-      "file": "future_carbs_4h/future_carbs_4h.patch",
+      "name": "no_auth",
+      "file": "no_auth/no_auth.patch",
       "provides": [
-        "future_carbs_4h"
+        "no_auth"
+      ]
+    },
+    {
+      "name": "2hlollipop",
+      "file": "2hlollipop/2hlollipop.patch",
+      "provides": [
+        "2hlollipop"
       ]
     },
     {
@@ -27,21 +34,14 @@
       "provides": [
         "basal_lock"
       ]
-    },
-    {
-      "name": "negative_insulin",
-      "file": "negative_insulin/main380_negative_insulin.patch",
-      "provides": [
-        "negative_insulin"
-      ]
     }
   ],
   "files": [
-    "patches/lnl-01-future_carbs_4h.patch",
-    "patches/lnl-02-profiles.patch",
-    "patches/lnl-03-basal_lock.patch",
-    "patches/lnl-04-negative_insulin.patch"
+    "patches/lnl-01-no_auth.patch",
+    "patches/lnl-02-2hlollipop.patch",
+    "patches/lnl-03-profiles.patch",
+    "patches/lnl-04-basal_lock.patch"
   ],
-  "builder_commit": "996d8a62cc0ab474e1f14ca21708c85ef211b6fc",
+  "builder_commit": "acc593bce8ec71c589b674dec5dcd95a80810fa6",
   "patch_commit": "1aa3319735ee600a189a82cf7e33ba19e76f56be"
 }
