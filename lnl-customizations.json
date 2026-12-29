@@ -1,0 +1,47 @@
+{
+  "branch": "main",
+  "selection": [
+    "future_carbs_4h",
+    "profiles",
+    "basal_lock",
+    "negative_insulin"
+  ],
+  "installed": [
+    {
+      "name": "future_carbs_4h",
+      "file": "future_carbs_4h/future_carbs_4h.patch",
+      "provides": [
+        "future_carbs_4h"
+      ]
+    },
+    {
+      "name": "profiles",
+      "file": "profiles/profiles.patch",
+      "provides": [
+        "profiles"
+      ]
+    },
+    {
+      "name": "basal_lock",
+      "file": "basal_lock/basal_lock.patch",
+      "provides": [
+        "basal_lock"
+      ]
+    },
+    {
+      "name": "negative_insulin",
+      "file": "negative_insulin/main380_negative_insulin.patch",
+      "provides": [
+        "negative_insulin"
+      ]
+    }
+  ],
+  "files": [
+    "patches/lnl-01-future_carbs_4h.patch",
+    "patches/lnl-02-profiles.patch",
+    "patches/lnl-03-basal_lock.patch",
+    "patches/lnl-04-negative_insulin.patch"
+  ],
+  "builder_commit": "996d8a62cc0ab474e1f14ca21708c85ef211b6fc",
+  "patch_commit": "1aa3319735ee600a189a82cf7e33ba19e76f56be"
+}
